@@ -7,3 +7,8 @@
     3. Integrations available for all major tools 
     4. Open source/Free/Actively developed 
     5. Supports all major GenAI use case
+
+
+# Why **Langchain** First?
+
+![alt text]({F9DA0EAC-1C6E-41CC-96C8-FF999BB6E01A}.png)
